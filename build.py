@@ -44,6 +44,14 @@ FAVOURITES = [
                    r"alarabiya\.net|dwamdstream103|francais-liveali\.cgtn|arabic-liveali\.cgtn|trtarabi"),
     ("Football et sport", r"UmFrdXRlblRWLWZyX0ZJRkFQbHVz|Vml6aW9fRklGQVBsdXNFbmdsaXNo|LEqui"),
 ]
+# Chaînes ajoutées depuis les listes par pays : (langue, pays, domaines des éditeurs ou de leurs prestataires)
+EXTRAS = [
+    ("Français", ("fr", "be", "ch"),
+     r"channels\.trace\.plus/|streamtv\.cdn\.dvmr\.fr|streaming01\.divercom\.be|canalalpha(ju)?\.vedge\.infomaniak"),
+    ("Arabe", ("sa", "kw", "lb", "ps", "qa"),
+     r"m\.live\.net\.sa|kwtktv2ta\.cdn\.mangomolo|live\.kwikmotion\.com|pbc\.furrera\.ps|"
+     r"castr\.net/.*|cdn\.catiacast\.video|htvmada\.mada\.ps"),
+]
 MIN_CHANNELS = 200
 
 
@@ -125,8 +133,14 @@ def main():
     blocked = {r["channel"] for r in csv.DictReader(io.StringIO(fetch(f"{database}/blocklist.csv")))}
 
     kept, seen = [], set()
-    for language, source in SOURCES:
+    sources = [(language, source, None) for language, source in SOURCES]
+    sources += [(language, f"{RAW}/iptv/gh-pages/countries/{country}.m3u", hosts)
+                for language, countries, hosts in EXTRAS for country in countries]
+    languages = ["Favoris", "Maroc", "Arabe", "Français"]
+    for language, source, hosts in sources:
         for lines, url in entries(fetch(source)):
+            if hosts and not re.search(hosts, url):
+                continue
             info = lines[0]
             match = re.search(r'tvg-id="([^"@]*)', info)
             cid = match.group(1) if match else ""
@@ -150,7 +164,7 @@ def main():
                 rank = favourite[0]
                 group = f'group-title="Favoris - {favourite[1]}"'
             info = re.sub(r'group-title="[^"]*"', lambda _: group, info)
-            kept.append({"sort": ([s for s, _ in SOURCES].index(language), rank, name.lower()),
+            kept.append({"sort": (languages.index(language), rank, name.lower()),
                          "lines": [info] + lines[1:], "url": url})
 
     if os.getenv("CHECK_LINKS", "1") == "1":
