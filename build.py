@@ -82,6 +82,43 @@ def is_dead(entry):
         return False
 
 
+# Réalisateurs dont les films anciens sont proposés sur Wikimedia Commons (licences libres).
+DIRECTORS = ["Georges Méliès", "Alice Guy", "Louis Feuillade", "Émile Cohl", "Auguste and Louis Lumière"]
+
+
+def classic_films():
+    """VOD : vidéos de plus d'une minute des catégories Commons « Films by <réalisateur> »."""
+    films, seen = [], set()
+    for director in DIRECTORS:
+        try:
+            r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=60,
+                             headers={"User-Agent": "moniptv/1.0 (https://github.com/webnour2026/moniptv)"},
+                             params={"action": "query", "format": "json", "generator": "search",
+                                     "gsrsearch": f'filetype:video deepcat:"Films by {director}"',
+                                     "gsrnamespace": 6, "gsrlimit": 50, "prop": "videoinfo",
+                                     "viprop": "url|size|derivatives"})
+            r.raise_for_status()
+            pages = r.json().get("query", {}).get("pages", {}).values()
+        except (requests.RequestException, ValueError) as error:
+            print(f"VOD {director} indisponible : {error}")
+            continue
+        found = 0
+        for page in sorted(pages, key=lambda p: p["title"]):
+            video = (page.get("videoinfo") or [{}])[0]
+            if video.get("duration", 0) < 60 or not video.get("url") or video["url"] in seen:
+                continue
+            seen.add(video["url"])
+            # Version allégée (480p ou moins) quand Commons en propose une.
+            light = [d for d in video.get("derivatives", [])
+                     if "webm" in d.get("type", "") and 0 < d.get("height", 0) <= 480]
+            url = max(light, key=lambda d: d["height"])["src"] if light else video["url"]
+            title = os.path.splitext(page["title"].split(":", 1)[1])[0].replace(",", " -")
+            films.append([f'#EXTINF:-1 group-title="VOD - Classiques français",{title} ({director})', url])
+            found += 1
+        print(f"VOD {director} : {found} films")
+    return films
+
+
 def main():
     database = f"{RAW}/database/master/data"
     channels = {r["id"]: r for r in csv.DictReader(io.StringIO(fetch(f"{database}/channels.csv")))}
@@ -129,6 +166,8 @@ def main():
         f.write("#EXTM3U\n")
         for e in sorted(kept, key=lambda e: e["sort"]):
             f.write("\n".join(e["lines"] + [e["url"]]) + "\n")
+        for film in classic_films():
+            f.write("\n".join(film) + "\n")
     print(f"Chaînes écrites : {len(kept)}")
 
 
