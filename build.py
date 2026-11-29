@@ -1,56 +1,110 @@
+"""Construit playlist.m3u : chaînes arabes, françaises et marocaines, classées par thème."""
+import csv
+import io
+import os
+import re
+from concurrent.futures import ThreadPoolExecutor
+
 import requests
 
-SOURCES_FULL = [
-    "https://iptv-org.github.io/iptv/countries/ma.m3u",
-    "https://iptv-org.github.io/iptv/countries/fr.m3u",
-    "https://iptv-org.github.io/iptv/languages/ara.m3u",
+RAW = "https://raw.githubusercontent.com/iptv-org"
+# L'ordre compte : une chaîne présente dans plusieurs listes garde le premier groupe.
+SOURCES = [
+    ("Maroc", f"{RAW}/iptv/gh-pages/countries/ma.m3u"),
+    ("Arabe", f"{RAW}/iptv/gh-pages/languages/ara.m3u"),
+    ("Français", f"{RAW}/iptv/gh-pages/languages/fra.m3u"),
 ]
+THEMES = [
+    ("Actualités", {"news", "business", "weather", "legislative"}),
+    ("Sport", {"sports", "auto", "outdoor"}),
+    ("Enfants", {"kids", "animation", "family"}),
+    ("Films et séries", {"movies", "series", "classic", "comedy"}),
+    ("Documentaires et culture", {"documentary", "culture", "education", "science",
+                                  "travel", "cooking", "lifestyle", "relax"}),
+    ("Musique", {"music"}),
+    ("Religion", {"religious"}),
+    ("Généralistes", {"general", "entertainment", "public", "interactive", "shop"}),
+]
+ORDER = [name for name, _ in THEMES] + ["Divers"]
+PAID = re.compile(r"\b(bein|osn|canal\s?\+|rmc sport|eurosport|netflix|hbo|disney|cin[eé]\+|ocs)", re.I)
+RAW_SERVER = re.compile(r"^https?://\d+\.\d+\.\d+\.\d+|/(live|movie)/[^/]+/[^/]+/\d+|username=")
+MIN_CHANNELS = 200
 
-NEWS_SOURCE = "https://iptv-org.github.io/iptv/categories/news.m3u"
-NEWS_LANGUAGES = ["French", "English", "Arabic"]
-
-MOVIES_SOURCE = "https://iptv-org.github.io/iptv/categories/movies.m3u"
-MOVIES_LANGUAGES = ["French", "Arabic"]
 
 def fetch(url):
-    r = requests.get(url, timeout=15)
+    r = requests.get(url, timeout=60)
     r.raise_for_status()
-    return r.text.splitlines()
+    r.encoding = "utf-8"
+    return r.text
 
-def merge(sources, filter_languages=None):
-    seen = set()
-    output = []
-    for src in sources:
-        lines = fetch(src)
-        i = 0
-        while i < len(lines):
-            if lines[i].startswith("#EXTINF"):
-                info = lines[i]
-                j = i + 1
-                extra = []
-                while j < len(lines) and lines[j].startswith("#EXTVLCOPT"):
-                    extra.append(lines[j])
-                    j += 1
-                if j >= len(lines):
-                    break
-                url = lines[j]
-                keep = True
-                if filter_languages is not None:
-                    keep = any(lang in info for lang in filter_languages)
-                if keep and url not in seen:
-                    seen.add(url)
-                    output.append(info)
-                    output.extend(extra)
-                    output.append(url)
-                i = j + 1
-            else:
-                i += 1
-    return output
+
+def entries(text):
+    current = []
+    for line in text.splitlines():
+        if line.startswith("#EXTINF"):
+            current = [line]
+        elif line.startswith("#") and current:
+            current.append(line)
+        elif line.strip() and current:
+            yield current, line.strip()
+            current = []
+
+
+def is_dead(entry):
+    """Ne retire que les flux introuvables (404/410) : le serveur GitHub est hors du Maroc,
+    un refus ou un délai dépassé peut n'être qu'un blocage géographique."""
+    headers = {}
+    for line in entry["lines"]:
+        if line.startswith("#EXTVLCOPT:http-referrer="):
+            headers["Referer"] = line.split("=", 1)[1]
+        elif line.startswith("#EXTVLCOPT:http-user-agent="):
+            headers["User-Agent"] = line.split("=", 1)[1]
+    try:
+        with requests.get(entry["url"], headers=headers, timeout=10, stream=True) as r:
+            return r.status_code in (404, 410)
+    except requests.RequestException:
+        return False
+
+
+def main():
+    database = f"{RAW}/database/master/data"
+    channels = {r["id"]: r for r in csv.DictReader(io.StringIO(fetch(f"{database}/channels.csv")))}
+    blocked = {r["channel"] for r in csv.DictReader(io.StringIO(fetch(f"{database}/blocklist.csv")))}
+
+    kept, seen = [], set()
+    for language, source in SOURCES:
+        for lines, url in entries(fetch(source)):
+            info = lines[0]
+            match = re.search(r'tvg-id="([^"@]*)', info)
+            cid = match.group(1) if match else ""
+            meta = channels.get(cid, {})
+            categories = set(meta.get("categories", "").split(";"))
+            name = info.rsplit(",", 1)[-1]
+            if (url in seen or cid in blocked or meta.get("is_nsfw") == "TRUE" or meta.get("closed")
+                    or "xxx" in categories or PAID.search(name) or RAW_SERVER.search(url)):
+                continue
+            seen.add(url)
+            theme = next((t for t, keys in THEMES if categories & keys), "Divers")
+            group = f'group-title="{language} - {theme}"'
+            info = re.sub(r'group-title="[^"]*"', lambda _: group, info)
+            kept.append({"sort": ([s for s, _ in SOURCES].index(language), ORDER.index(theme), name.lower()),
+                         "lines": [info] + lines[1:], "url": url})
+
+    if os.getenv("CHECK_LINKS", "1") == "1":
+        with ThreadPoolExecutor(max_workers=30) as pool:
+            dead = list(pool.map(is_dead, kept))
+        print(f"Liens morts retirés : {sum(dead)}")
+        kept = [e for e, d in zip(kept, dead) if not d]
+
+    if len(kept) < MIN_CHANNELS:
+        raise SystemExit(f"Seulement {len(kept)} chaînes : playlist.m3u conservée")
+
+    with open("playlist.m3u", "w", encoding="utf-8") as f:
+        f.write("#EXTM3U\n")
+        for e in sorted(kept, key=lambda e: e["sort"]):
+            f.write("\n".join(e["lines"] + [e["url"]]) + "\n")
+    print(f"Chaînes écrites : {len(kept)}")
+
 
 if __name__ == "__main__":
-    all_lines = ["#EXTM3U"]
-    all_lines += merge(SOURCES_FULL)
-    all_lines += merge([NEWS_SOURCE], filter_languages=NEWS_LANGUAGES)
-    all_lines += merge([MOVIES_SOURCE], filter_languages=MOVIES_LANGUAGES)
-    with open("playlist.m3u", "w", encoding="utf-8") as f:
-        f.write("\n".join(all_lines))
+    main()
