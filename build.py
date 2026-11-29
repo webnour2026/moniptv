@@ -168,6 +168,14 @@ def main():
             f.write("\n".join(e["lines"] + [e["url"]]) + "\n")
         for film in classic_films():
             f.write("\n".join(film) + "\n")
+    # Version allégée pour les lecteurs de TV : favoris seuls, sans attributs ni options spéciales.
+    with open("favoris.m3u", "w", encoding="utf-8", newline="\r\n") as f:
+        f.write("#EXTM3U\n")
+        for e in sorted(kept, key=lambda e: e["sort"]):
+            group = re.search(r'group-title="(Favoris[^"]*)"', e["lines"][0])
+            if group and ".m3u8" in e["url"]:
+                name = e["lines"][0].rsplit(",", 1)[-1]
+                f.write(f'#EXTINF:-1 group-title="{group.group(1)}",{name}\n{e["url"]}\n')
     print(f"Chaînes écrites : {len(kept)}")
 
 
