@@ -10,6 +10,9 @@ import requests
 RAW = "https://raw.githubusercontent.com/iptv-org"
 # L'ordre compte : une chaîne présente dans plusieurs listes garde le premier groupe.
 SOURCES = [
+    # Chaînes choisies : seuls les flux servis par les diffuseurs listés dans FAVOURITES sont repris.
+    *[("Favoris", f"{RAW}/iptv/gh-pages/{p}.m3u") for p in (
+        "countries/ma", "countries/dz", "countries/eg", "categories/news", "categories/sports")],
     ("Maroc", f"{RAW}/iptv/gh-pages/countries/ma.m3u"),
     ("Arabe", f"{RAW}/iptv/gh-pages/languages/ara.m3u"),
     ("Français", f"{RAW}/iptv/gh-pages/languages/fra.m3u"),
@@ -28,6 +31,19 @@ THEMES = [
 ORDER = [name for name, _ in THEMES] + ["Divers"]
 PAID = re.compile(r"\b(bein|osn|canal\s?\+|rmc sport|eurosport|netflix|hbo|disney|cin[eé]\+|ocs)", re.I)
 RAW_SERVER = re.compile(r"^https?://\d+\.\d+\.\d+\.\d+|/(live|movie)/[^/]+/[^/]+/\d+|username=")
+# Relais tiers qui rediffusent des chaînes sans en être le diffuseur.
+RELAYS = re.compile(r"cdn-redge\.media/livehls/oeu/|Paradise-91/ParaTV|freem3u\.|jmp2\.uk/(?!plu-)")
+# (rubrique, domaines des diffuseurs ou de leurs services gratuits)
+FAVOURITES = [
+    ("Maroc", r"cdn-globecast\.akamaized\.net/live/eds/2m_monde|easybroadcast\.io/abr_corp/83_medi1tv"),
+    ("Algérie", r"easybroadcast\.io/abr_corp/66_al24|elheddaftv\.com"),
+    ("Égypte", r"alghadtv|edgenextcdn\.net/live/bitmovin-mbc-masr"),
+    ("Actualités", r"getaj\.net|thehlive\.com/AJA2|bbc_arabic_tv|live\.france24\.com/hls/live/[^/]+/F24_(AR|FR|EN)|"
+                   r"cdn-euronews\.akamaized\.net/live/eds/africanews|UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlz|"
+                   r"plu-61de96114757070008d33cae|live-stream\.skynewsarabia\.com/c-horizontal|asharq\.com/asharq\.m3u8|"
+                   r"alarabiya\.net|dwamdstream103|francais-liveali\.cgtn|arabic-liveali\.cgtn|trtarabi"),
+    ("Football et sport", r"UmFrdXRlblRWLWZyX0ZJRkFQbHVz|Vml6aW9fRklGQVBsdXNFbmdsaXNo|LEqui"),
+]
 MIN_CHANNELS = 200
 
 
@@ -81,13 +97,23 @@ def main():
             categories = set(meta.get("categories", "").split(";"))
             name = info.rsplit(",", 1)[-1]
             if (url in seen or cid in blocked or meta.get("is_nsfw") == "TRUE" or meta.get("closed")
-                    or "xxx" in categories or PAID.search(name) or RAW_SERVER.search(url)):
+                    or "xxx" in categories or PAID.search(name) or RAW_SERVER.search(url)
+                    or RELAYS.search(url)):
                 continue
             seen.add(url)
             theme = next((t for t, keys in THEMES if categories & keys), "Divers")
             group = f'group-title="{language} - {theme}"'
+            rank = ORDER.index(theme)
+            if language == "Favoris":
+                favourite = next(((i, label) for i, (label, pattern) in enumerate(FAVOURITES)
+                                  if re.search(pattern, url)), None)
+                if not favourite:
+                    seen.discard(url)
+                    continue
+                rank = favourite[0]
+                group = f'group-title="Favoris - {favourite[1]}"'
             info = re.sub(r'group-title="[^"]*"', lambda _: group, info)
-            kept.append({"sort": ([s for s, _ in SOURCES].index(language), ORDER.index(theme), name.lower()),
+            kept.append({"sort": ([s for s, _ in SOURCES].index(language), rank, name.lower()),
                          "lines": [info] + lines[1:], "url": url})
 
     if os.getenv("CHECK_LINKS", "1") == "1":
