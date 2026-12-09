@@ -90,12 +90,16 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
 #EXTINF:-1 tvg-id="AlIraqiaNews.iq@SD" tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="Arabe - Actualités",Al Iraqia News (720p)
 https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
+#EXTINF:-1 tvg-id="AlJanoubTV.iq@SD" tvg-logo="https://i.imgur.com/rxDh6W1.png" group-title="Arabe - Actualités",Al Janoub TV
+https://live.alissahost.net/hls/test.m3u8
 #EXTINF:-1 tvg-id="AlMasarTV.ly@SD" tvg-logo="https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU" group-title="Arabe - Actualités",Al Masar TV (576p)
 https://starmenajo.com/hls/almasar/index.m3u8
 #EXTINF:-1 tvg-id="AlMashhad.ae@SD" tvg-logo="https://i.imgur.com/6G6fxs5.png" group-title="Arabe - Actualités",Al Mashhad (1080p)
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
 #EXTINF:-1 tvg-id="AlMasirah.ye@SD" tvg-logo="https://i.imgur.com/V055t5e.png" group-title="Arabe - Actualités",Al Masirah (720p) [Not 24/7]
 https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AlMasirahMubacher.ye@SD" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="Arabe - Actualités",Al Masirah Mubacher (642p) [Not 24/7]
+https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMayadeenTV.lb@SD" tvg-logo="https://i.imgur.com/GtQOKeW.png" group-title="Arabe - Actualités",Al Mayadeen TV (576p)
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlNajahNews.ps@SD" tvg-logo="https://i.imgur.com/c2bwn4G.png" group-title="Arabe - Actualités",Al Najah News (720p)
@@ -184,6 +188,8 @@ https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m
 https://stream.skynewsarabia.com/vertical/vertical.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="Arabe - Actualités",Syria TV (1080p)
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="UNews.lb@SD" tvg-logo="" group-title="Arabe - Actualités",UNews (1080p)
+https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
 #EXTINF:-1 tvg-id="VoiceofLebanon.lb@SD" tvg-logo="https://i.imgur.com/f8WcqRY.png" group-title="Arabe - Actualités",Voice of Lebanon (1080p)
 https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="WelatTV.sy@HD" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="Arabe - Actualités",Welat TV (1080i)
@@ -306,6 +312,10 @@ https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
 https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
 #EXTINF:-1 tvg-id="MBCMood.sa@HD" tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png" group-title="Arabe - Musique",MBC Mood (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
+#EXTINF:-1 tvg-id="MelodyFM.jo@SD" tvg-logo="https://i.imgur.com/J8omcNz.png" group-title="Arabe - Musique",Melody FM (720p) [Not 24/7]
+https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="mfm.lb@HD" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg" group-title="Arabe - Musique",mfm (1080p)
+https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
 #EXTINF:-1 tvg-id="MohammedAbdo.sa@SD" tvg-logo="https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png" group-title="Arabe - Musique",Mohammed Abdo (1080p)
 https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
 #EXTINF:-1 tvg-id="MosaiqueFM.tn@SD" tvg-logo="https://i.imgur.com/GDUykah.png" group-title="Arabe - Musique",Mosaique FM (1080p)
@@ -508,12 +518,16 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
 #EXTINF:-1 tvg-id="ElWatania2.tn@SD" tvg-logo="https://i.imgur.com/kgkrD3V.png" group-title="Arabe - Généralistes",El Watania 2 (1080p)
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="ElsharqTV.tr@SD" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="Arabe - Généralistes",Elsharq TV (1080p) [Not 24/7]
+https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ElwataniaTV.dz@SD" tvg-logo="https://i.imgur.com/NKR8WFq.png" group-title="Arabe - Généralistes",Elwatania TV (1080i)
 https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 #EXTINF:-1 tvg-id="ERiTV1.er@SD" tvg-logo="https://i.imgur.com/bTR0Huw.png" group-title="Arabe - Généralistes",ERi-TV 1 (576p)
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 #EXTINF:-1 tvg-id="FujairahTV.ae@SD" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="Arabe - Généralistes",Fujairah TV (720p)
 https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HalaLondon.uk@SD" tvg-logo="https://i.imgur.com/bM4VZDH.png" group-title="Arabe - Généralistes",Hala London (1080p)
+https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
 #EXTINF:-1 tvg-id="HalaTV.il@SD" tvg-logo="https://i.imgur.com/028M4Ew.png" group-title="Arabe - Généralistes",Hala TV (1080p) [Not 24/7]
 https://stream.panet.com/edge/halaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="IraqFuture.iq@SD" tvg-logo="https://i.imgur.com/Z7woTe5.png" group-title="Arabe - Généralistes",Iraq Future (480p)
@@ -658,6 +672,8 @@ https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
 #EXTINF:-1 tvg-id="Africa24Sport.fr@SD" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="Français - Actualités",Africa 24 Sport (1080p)
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:-1 tvg-id="AfrikInfoTV.gn@SD" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="Français - Actualités",Afrik Info TV
+https://kali.vdopanel.com:3119/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="AfriqueMedia.cm@SD" tvg-logo="https://i.imgur.com/spQgX7X.png" http-referrer="https://odysee.com" group-title="Français - Actualités",Afrique Media (720p)
 #EXTVLCOPT:http-referrer=https://odysee.com
 https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/master.m3u8
@@ -702,8 +718,6 @@ https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=END&sta
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
 #EXTINF:-1 tvg-id="CanalZ.be@SD" tvg-logo="https://i.imgur.com/qtiGLzZ.png" group-title="Français - Actualités",Canal Z (1080p)
 https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8
-#EXTINF:-1 tvg-id="ChampionTV.ci@SD" tvg-logo="https://i.imgur.com/WjHSrHN.png" group-title="Français - Actualités",Champion TV
-https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8
 #EXTINF:-1 tvg-id="CRTVNews.cm@SD" tvg-logo="https://i.imgur.com/5CshVf9.png" group-title="Français - Actualités",CRTV News (1080p)
 https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8
 #EXTINF:-1 tvg-id="EbS.be@SD" tvg-logo="https://i.imgur.com/DIIRPNN.png" group-title="Français - Actualités",EbS (1080p)
@@ -1218,6 +1232,8 @@ https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8
 https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
 #EXTINF:-1 tvg-id="QU4TRELiegeMedia.be@SD" tvg-logo="https://i.imgur.com/GHFuvmZ.png" group-title="Français - Généralistes",QU4TRE Liege Media (1080p)
 https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8
+#EXTINF:-1 tvg-id="RadioTeleGinen.ht@SD" tvg-logo="https://i.imgur.com/ESlt16G.png" group-title="Français - Généralistes",Radio Tele Ginen (1080p)
+http://teleginen.srfms.com:1935/teleginen/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTelePlanetCompas.ht@SD" tvg-logo="https://i.imgur.com/ddb4lsa.png" group-title="Français - Généralistes",Radio Tele Planet Compas (720p) [Not 24/7]
 https://5dcab9aed5331.streamlock.net/mrcompas1/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTelevisionShilo.ht@SD" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/98960.v3.png" group-title="Français - Généralistes",Radio Television Shilo (720p) [Not 24/7]
@@ -1246,10 +1262,16 @@ https://live20.bozztv.com/dvrfl06/astv/astv-saraouna/index.m3u8
 https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8
 #EXTINF:-1 tvg-id="SenewebTV.sn@SD" tvg-logo="https://i.imgur.com/i9P2qjs.png" group-title="Français - Généralistes",Seneweb TV [Geo-blocked]
 https://vdo2.pro-fhi.net:3297/stream/play.m3u8
+#EXTINF:-1 tvg-id="SenJeunesTV.sn@SD" tvg-logo="https://i.imgur.com/MeCSPsI.jpg" group-title="Français - Généralistes",SenJeunes TV (480p) [Not 24/7]
+https://stream.sen-gt.com/senjeunestv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="SpeedlineTV.bj@SD" tvg-logo="https://i.imgur.com/1lXShsh.png" group-title="Français - Généralistes",Speedline TV
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8
 #EXTINF:-1 tvg-id="TalTV.ne@SD" tvg-logo="https://i.imgur.com/KWMP0t1.png" group-title="Français - Généralistes",Tal TV (1080p)
 https://mediaserver1.castpin.com/hls/taltv/index.m3u8
 #EXTINF:-1 tvg-id="TebeoTV.fr@SD" tvg-logo="https://i.imgur.com/WdZWBEd.png" group-title="Français - Généralistes",Tebeo TV (576i)
 https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleBoston.us@SD" tvg-logo="https://i.imgur.com/xeTtup8.png" group-title="Français - Généralistes",Tele Boston (480p)
+https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
 #EXTINF:-1 tvg-id="TelePam.us@SD" tvg-logo="https://i.ibb.co/xMYMyHh/telepammmm.png" group-title="Français - Généralistes",Tele Pam (1080p)
 https://watch.haitilive.net/app/2020/telepam/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="TelePeyi.gf@SD" tvg-logo="https://i.imgur.com/LJ9sXaB.png" group-title="Français - Généralistes",Tele Peyi (720p)
@@ -1362,193 +1384,3 @@ https://tvlocales-live.freecaster.com/vedia/95d2f480-b0b0-4027-9f4a-057183312305
 https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
 #EXTINF:-1 tvg-id="VosgesTV.fr@SD" tvg-logo="https://i.imgur.com/7y7ancc.png" group-title="Français - Divers",Vosges TV (576p) [Not 24/7]
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
-#EXTINF:-1 group-title="VOD - Classiques français",Bébé tire à la cible (1912) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bc/B%C3%A9b%C3%A9_tire_%C3%A0_la_cible_%281912%29.webm/B%C3%A9b%C3%A9_tire_%C3%A0_la_cible_%281912%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",C'est Papa qui prend la purge -fragment- (1907) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ea/C%27est_Papa_qui_prend_la_purge_-fragment-_%281907%29.webm/C%27est_Papa_qui_prend_la_purge_-fragment-_%281907%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",ERREUR TRAGIQUE (Extrait) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5c/ERREUR_TRAGIQUE_%28Extrait%29.webm/ERREUR_TRAGIQUE_%28Extrait%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Héliogabale (1911) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/H%C3%A9liogabale_%281911%29.webm/H%C3%A9liogabale_%281911%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 01 - L'Ombre mystérieuse (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/5/5e/Judex_-_Episode_01_-_L%27Ombre_myst%C3%A9rieuse_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 02 - L'Expiation (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/3/3d/Judex_-_Episode_02_-_L%27Expiation_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 03 - La Meute fantastique (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/1/10/Judex_-_Episode_03_-_La_Meute_fantastique_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 05 - Le moulin tragique (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/f/f7/Judex_-_Episode_05_-_Le_moulin_tragique_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 06 - Le Môme Réglisse (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/3/3f/Judex_-_Episode_06_-_Le_M%C3%B4me_R%C3%A9glisse.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 07 - La Femme en noir (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/b/b6/Judex_-_Episode_07_-_La_Femme_en_noir_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 08- Les Souterrains du château rouge (1916)  (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/6/68/Judex_-_Episode_08-_Les_Souterrains_du_ch%C3%A2teau_rouge_%281916%29_.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 09 - When the Child Appears (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/4/41/Judex_-_Episode_09_-_When_the_Child_Appears_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 10 - Le Coeur de Jacqueline (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/b/bf/Judex_-_Episode_10_-_Le_Coeur_de_Jacqueline_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 11 - L'Ondine (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/c/cb/Judex_-_Episode_11_-_L%27Ondine_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 12 - The Forgiveness of Love (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/1/1a/Judex_-_Episode_12_-_The_Forgiveness_of_Love_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",L'AGONIE DE BYZANCE (Extrait 1) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/1/1f/L%27AGONIE_DE_BYZANCE_%28Extrait_1%29.webm?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",L'AGONIE DE BYZANCE (Extrait 2) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/5/5e/L%27AGONIE_DE_BYZANCE_%28Extrait_2%29.webm?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",L'AGONIE DE BYZANCE (Extrait 3) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/0/05/L%27AGONIE_DE_BYZANCE_%28Extrait_3%29.webm?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",L'AGONIE DE BYZANCE (Extrait 4) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/7/72/L%27AGONIE_DE_BYZANCE_%28Extrait_4%29.webm?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",La Possession de l'enfant (1909) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/b/b3/La_Possession_de_l%27enfant_%281909%29.webm?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",La Tare (1911) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/La_Tare_%281911%29.webm/La_Tare_%281911%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",La course aux potirons (1908) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9e/La_course_aux_potirons_%281908%29.webm/La_course_aux_potirons_%281908%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",La hantise (1912) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/La_hantise_%281912%29.webm/La_hantise_%281912%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le Printemps (1909) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e4/Le_Printemps_%281909%29.webm/Le_Printemps_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le Trust Fragment 1 (1911) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d5/Le_Trust_Fragment_1_%281911%29.webm/Le_Trust_Fragment_1_%281911%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le Trust Fragment 2 (1911) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/0/07/Le_Trust_Fragment_2_%281911%29.webm/Le_Trust_Fragment_2_%281911%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le récit du colonel (1907) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cf/Le_r%C3%A9cit_du_colonel_%281907%29.webm/Le_r%C3%A9cit_du_colonel_%281907%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le trust - ou les batailles de l'argent (1911) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Le_trust%2C_ou_les_batailles_de_l%27argent_%281911%29.webm/Le_trust%2C_ou_les_batailles_de_l%27argent_%281911%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires (1915) par Louis Feuillade (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5d/Les_Vampires_%281915%29_par_Louis_Feuillade.webm/Les_Vampires_%281915%29_par_Louis_Feuillade.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires - L'Evasion du mort (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/23/Les_Vampires_-_L%27Evasion_du_mort_%281916%29.webm/Les_Vampires_-_L%27Evasion_du_mort_%281916%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires - L'Homme des poisons (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/28/Les_Vampires_-_L%27Homme_des_poisons_%281916%29.webm/Les_Vampires_-_L%27Homme_des_poisons_%281916%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires - La Bague qui tue (1915) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Les_Vampires_-_La_Bague_qui_tue_%281915%29.webm/Les_Vampires_-_La_Bague_qui_tue_%281915%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires - Le Cryptogramme rouge (1915) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Les_Vampires_-_Le_Cryptogramme_rouge_%281915%29.webm/Les_Vampires_-_Le_Cryptogramme_rouge_%281915%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires - Le Maître de la foudre (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/7/70/Les_Vampires_-_Le_Ma%C3%AEtre_de_la_foudre_%281916%29.webm/Les_Vampires_-_Le_Ma%C3%AEtre_de_la_foudre_%281916%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires - Le Spectre (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f5/Les_Vampires_-_Le_Spectre_%281916%29.webm/Les_Vampires_-_Le_Spectre_%281916%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires - Les Noces sanglantes (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Les_Vampires_-_Les_Noces_sanglantes_%281916%29.webm/Les_Vampires_-_Les_Noces_sanglantes_%281916%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires - Les Yeux qui fascinent (1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/3/36/Les_Vampires_-_Les_Yeux_qui_fascinent_%281916%29.webm/Les_Vampires_-_Les_Yeux_qui_fascinent_%281916%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Vampires - Satanas(1916) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Les_Vampires_-_Satanas%281916%29.webm/Les_Vampires_-_Satanas%281916%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",The Heart and Money 1912 LOUIS FEUILLADE LEONCE PERRET Le coeur et l argent (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/The_Heart_and_Money_1912_LOUIS_FEUILLADE_LEONCE_PERRET_Le_coeur_et_l_argent.webm/The_Heart_and_Money_1912_LOUIS_FEUILLADE_LEONCE_PERRET_Le_coeur_et_l_argent.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) by Louis Feuillade (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/Tih_Minh_%281918%29_by_Louis_Feuillade.webm/Tih_Minh_%281918%29_by_Louis_Feuillade.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) - part 1 (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/d/de/Tih_Minh_%281918%29%2C_part_1.webm/Tih_Minh_%281918%29%2C_part_1.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) - part 11 (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Tih_Minh_%281918%29%2C_part_11.webm/Tih_Minh_%281918%29%2C_part_11.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) - part 12 (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/8/84/Tih_Minh_%281918%29%2C_part_12.webm/Tih_Minh_%281918%29%2C_part_12.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) - part 2 (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Tih_Minh_%281918%29%2C_part_2.webm/Tih_Minh_%281918%29%2C_part_2.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) - part 3 (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Tih_Minh_%281918%29%2C_part_3.webm/Tih_Minh_%281918%29%2C_part_3.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) - part 6 (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2a/Tih_Minh_%281918%29%2C_part_6.webm/Tih_Minh_%281918%29%2C_part_6.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) - part 7 (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/Tih_Minh_%281918%29%2C_part_7.webm/Tih_Minh_%281918%29%2C_part_7.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) - part 8 (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ae/Tih_Minh_%281918%29%2C_part_8.webm/Tih_Minh_%281918%29%2C_part_8.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Tih Minh (1918) - part 9 (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Tih_Minh_%281918%29%2C_part_9.webm/Tih_Minh_%281918%29%2C_part_9.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Une dame vraiment bien (1908) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Une_dame_vraiment_bien_%281908%29.webm/Une_dame_vraiment_bien_%281908%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Affaires de coeur (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/Affaires_de_coeur_%281909%29.webm/Affaires_de_coeur_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Clair de Lune Espagnol (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4e/Clair_de_Lune_Espagnol_%281909%29.webm/Clair_de_Lune_Espagnol_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Clair de lune espagnol (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2c/Clair_de_lune_espagnol_%281909%29.webm/Clair_de_lune_espagnol_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Emile Cohl - Fantasmagorie 1908 - YouTube.theora (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/9/95/Emile_Cohl_-_Fantasmagorie_1908_-_YouTube.theora.ogv/Emile_Cohl_-_Fantasmagorie_1908_-_YouTube.theora.ogv.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",En route (1910)  (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/5/53/En_route_%281910%29_.webm/En_route_%281910%29_.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Fantasmagorie (1908) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f2/Fantasmagorie_%281908%29.webm/Fantasmagorie_%281908%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Fantasmagorie1908FirstCartoonEver-swh448fld1g (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/Fantasmagorie1908FirstCartoonEver-swh448fld1g.ogv/Fantasmagorie1908FirstCartoonEver-swh448fld1g.ogv.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",L'Eventail animé (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e8/L%27Eventail_anim%C3%A9_%281909%29.webm/L%27Eventail_anim%C3%A9_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",L'enfance de l'art (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/L%27enfance_de_l%27art_%281910%29.webm/L%27enfance_de_l%27art_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",L'hôtel du silence (1908) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/L%27h%C3%B4tel_du_silence_%281908%29.webm/L%27h%C3%B4tel_du_silence_%281908%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",La Fantasmagorie (1908) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/c/c0/La_Fantasmagorie_%281908%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-#EXTINF:-1 group-title="VOD - Classiques français",La maison du fantoche (Emile Cohl - 1916) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dc/La_maison_du_fantoche_%28Emile_Cohl_-_1916%29.webm/La_maison_du_fantoche_%28Emile_Cohl_-_1916%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le Binetoscope (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Le_Binetoscope_%281910%29.webm/Le_Binetoscope_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le Cerceau magique (1908) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6c/Le_Cerceau_magique_%281908%29.webm/Le_Cerceau_magique_%281908%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le Ratelier (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/Le_Ratelier_%281909%29.ogv/Le_Ratelier_%281909%29.ogv.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le cauchemar de Fantoche (1908) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/Le_cauchemar_de_Fantoche_%281908%29.webm/Le_cauchemar_de_Fantoche_%281908%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le champion du jeu à la mode (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f8/Le_champion_du_jeu_%C3%A0_la_mode_%281910%29.webm/Le_champion_du_jeu_%C3%A0_la_mode_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le cheveu délateur (1911) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/1/10/Le_cheveu_d%C3%A9lateur_%281911%29.webm/Le_cheveu_d%C3%A9lateur_%281911%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le peintre néo-impressioniste (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/0/06/Le_peintre_n%C3%A9o-impressioniste_%281910%29.webm/Le_peintre_n%C3%A9o-impressioniste_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le petit Chantecler (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/Le_petit_Chantecler_%281910%29.webm/Le_petit_Chantecler_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le placier est tenace (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8f/Le_placier_est_tenace_%281910%29.webm/Le_placier_est_tenace_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le retapeur de cervelles (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/Le_retapeur_de_cervelles_%281910%29.webm/Le_retapeur_de_cervelles_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le songe du garçon de café (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/Le_songe_du_gar%C3%A7on_de_caf%C3%A9_%281910%29.webm/Le_songe_du_gar%C3%A7on_de_caf%C3%A9_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le tout petit Faust (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7e/Le_tout_petit_Faust_%281910%29.webm/Le_tout_petit_Faust_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Allumettes ensorcelées (1913) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ae/Les_Allumettes_ensorcel%C3%A9es_%281913%29.webm/Les_Allumettes_ensorcel%C3%A9es_%281913%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Beaux-arts mystérieux (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d2/Les_Beaux-arts_myst%C3%A9rieux_%281910%29.webm/Les_Beaux-arts_myst%C3%A9rieux_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les Joyeux Microbes (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1d/Les_Joyeux_Microbes_%281909%29.webm/Les_Joyeux_Microbes_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les aventures du baron du Crac (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e5/Les_aventures_du_baron_du_Crac_%281910%29.webm/Les_aventures_du_baron_du_Crac_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les chaussures matrimoniales (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/7/77/Les_chaussures_matrimoniales_%281909%29.webm/Les_chaussures_matrimoniales_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les couronnes (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Les_couronnes_%281909%29.webm/Les_couronnes_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les douze travaux d'Hercule (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/Les_douze_travaux_d%27Hercule_%281910%29.webm/Les_douze_travaux_d%27Hercule_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les exploits de Feu Follet (1911)  (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/Les_exploits_de_Feu_Follet_%281911%29_.webm/Les_exploits_de_Feu_Follet_%281911%29_.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les fantaisies d'Agénor Maltracé (1911)  (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/0/09/Les_fantaisies_d%27Ag%C3%A9nor_Maltrac%C3%A9_%281911%29_.webm/Les_fantaisies_d%27Ag%C3%A9nor_Maltrac%C3%A9_%281911%29_.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les générations comiques (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fa/Les_g%C3%A9n%C3%A9rations_comiques_%281909%29.webm/Les_g%C3%A9n%C3%A9rations_comiques_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les locataires d'à côté (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/1/14/Les_locataires_d%27%C3%A0_c%C3%B4t%C3%A9_%281909%29.webm/Les_locataires_d%27%C3%A0_c%C3%B4t%C3%A9_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les lunettes féériques (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4b/Les_lunettes_f%C3%A9%C3%A9riques_%281909%29.webm/Les_lunettes_f%C3%A9%C3%A9riques_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Les quatre petits tailleurs (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/3/32/Les_quatre_petits_tailleurs_%281910%29.webm/Les_quatre_petits_tailleurs_%281910%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Mobilier Fidele -The Automatic Moving Company (1910) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d1/Mobilier_Fidele_-The_Automatic_Moving_Company_%281910%29.ogv/Mobilier_Fidele_-The_Automatic_Moving_Company_%281910%29.ogv.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Moderne Ecole (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/0/07/Moderne_Ecole_%281909%29.webm/Moderne_Ecole_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Monsieur Clown chez les Lilliputiens (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0c/Monsieur_Clown_chez_les_Lilliputiens_%281909%29.webm/Monsieur_Clown_chez_les_Lilliputiens_%281909%29.webm.240p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Monsieur Clown chez les lilliputiens (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/0/08/Monsieur_Clown_chez_les_lilliputiens_%281909%29.webm/Monsieur_Clown_chez_les_lilliputiens_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Porcelaines tendres (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/0/06/Porcelaines_tendres_%281909%29.webm/Porcelaines_tendres_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Soyons donc sportifs (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4d/Soyons_donc_sportifs_%281909%29.webm/Soyons_donc_sportifs_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Transfigurations (1909) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/4/49/Transfigurations_%281909%29.webm/Transfigurations_%281909%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Un drame chez les fantoches (1908) (Émile Cohl)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/1/13/Un_drame_chez_les_fantoches_%281908%29.webm/Un_drame_chez_les_fantoches_%281908%29.webm.480p.vp9.webm
