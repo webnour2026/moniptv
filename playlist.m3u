@@ -100,8 +100,6 @@ https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
 https://starmenajo.com/hls/almasar/index.m3u8
 #EXTINF:-1 tvg-id="AlMashhad.ae@SD" tvg-logo="https://i.imgur.com/6G6fxs5.png" group-title="Arabe - Actualités",Al Mashhad (1080p)
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1 tvg-id="AlMasirah.ye@SD" tvg-logo="https://i.imgur.com/V055t5e.png" group-title="Arabe - Actualités",Al Masirah (720p) [Not 24/7]
-https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMasirahMubacher.ye@SD" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="Arabe - Actualités",Al Masirah Mubacher (642p) [Not 24/7]
 https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMayadeenTV.lb@SD" tvg-logo="https://i.imgur.com/GtQOKeW.png" group-title="Arabe - Actualités",Al Mayadeen TV (576p)
@@ -326,6 +324,8 @@ https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
 https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
 #EXTINF:-1 tvg-id="MosaiqueFM.tn@SD" tvg-logo="https://i.imgur.com/GDUykah.png" group-title="Arabe - Musique",Mosaique FM (1080p)
 https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="NidaeAlIslamRadio.sa@SD" tvg-logo="https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png" group-title="Arabe - Musique",Nidae AlIslam Radio (1080p)
+https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
 #EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="Arabe - Musique",NogoumFMTV (672p) [Not 24/7]
 https://nogoumtv.nrpstream.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="OneTV.lb@SD" tvg-logo="https://i.imgur.com/O4DuR9G.png" group-title="Arabe - Musique",One TV (1080p)
@@ -374,6 +374,8 @@ https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
 https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlRafidainTV.tr@SD" tvg-logo="https://i.imgur.com/rjXDCN5.png" group-title="Arabe - Religion",Al-Rafidain TV (720p) [Not 24/7]
 https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSahatTV.ye@SD" tvg-logo="https://i.imgur.com/UVndAta.png" group-title="Arabe - Religion",Al-Sahat TV (720p)
+https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
 #EXTINF:-1 tvg-id="AlabbassiaTV.iq@HD" tvg-logo="https://raw.githubusercontent.com/Alabbassia2026/Alabbassia-TV-Official/main/Logo%20PNG.png" group-title="Arabe - Religion",Alabbassia TV (1080p)
 https://stream.alabbassia.com/live/alabbassia/index.m3u8
 #EXTINF:-1 tvg-id="AlfathSonnahTV.eg@SD" tvg-logo="https://i.imgur.com/7VYJStp.png" group-title="Arabe - Religion",Alfath Sonnah TV (1080p)
@@ -1125,8 +1127,6 @@ https://api.albayane.ci/streams/tv/playlist.m3u8
 https://cdn.mycloudstream.io/hls/live/broadcast/wokrhjkd/index.m3u8
 #EXTINF:-1 tvg-id="A2iTV.it@SD" tvg-logo="https://i.imgur.com/YlDFir7.jpg" group-title="Français - Généralistes",A2i TV (1080p)
 https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
-#EXTINF:-1 tvg-id="ACTV.be@SD" tvg-logo="https://files.catbox.moe/8v2y8m.png" group-title="Français - Généralistes",ACTV (Belgium) (504p)
-https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
 #EXTINF:-1 tvg-id="AfroturkTV.tr@SD" tvg-logo="https://i.imgur.com/fWlLvRA.png" group-title="Français - Généralistes",Afroturk TV (1080p)
 https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="AlpedHuezTV.fr@SD" tvg-logo="https://i.imgur.com/090tCQ5.png" group-title="Français - Généralistes",Alpe d'Huez TV (720p) [Not 24/7]
@@ -1222,6 +1222,8 @@ https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
 https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKTVDT" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="Français - Généralistes",Ici Radio-Canada Tele CKTV-DT [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
+#EXTINF:-1 tvg-id="KabackTV.gn@SD" tvg-logo="https://i.imgur.com/oIe98p4.png" group-title="Français - Généralistes",Kaback TV (1080p)
+https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 tvg-id="KalacTV.gn@SD" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="Français - Généralistes",Kalac TV (1080p)
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
 #EXTINF:-1 tvg-id="LauraDaveMediaTV.cm@SD" tvg-logo="https://i.imgur.com/zzG1S2n.png" group-title="Français - Généralistes",Laura Dave Media TV (720p)
@@ -1251,6 +1253,8 @@ https://hls.newworldtv.com/nw-magazine/video/live.m3u8
 https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8
 #EXTINF:-1 tvg-id="ORTM1.ml@SD" tvg-logo="https://i.imgur.com/eKUpcls.png" group-title="Français - Généralistes",ORTM 1
 https://cs2.push2stream.com/ORTM-DVR/playlist.m3u8
+#EXTINF:-1 tvg-id="PLEXTV.cm@SD" tvg-logo="https://i.ibb.co/H4VktvG/Plex-TV-237.jpg" group-title="Français - Généralistes",PLEX TV (720p)
+http://connectiktv.ddns.net:5000/plextv/@plextv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVANIMEGO.de@FR" tvg-logo="https://images.pluto.tv/channels/691b3669c48674840c3b832a/colorLogoPNG_1778491402325.png" group-title="Français - Généralistes",Pluto TV ANIME GO!
 https://jmp2.uk/plu-691b3669c48674840c3b832a.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFrenchCollection.de@FR" tvg-logo="https://images.pluto.tv/channels/62f3e0522443200008c567d7/colorLogoPNG.png" group-title="Français - Généralistes",Pluto TV French Collection
@@ -1345,12 +1349,8 @@ https://live.azenagroup.com/zenith/index.ll.m3u8
 https://live.zitata.tv/direct-hls/playlist.m3u8
 #EXTINF:-1 tvg-id="BIPTV.fr@SD" tvg-logo="https://i.imgur.com/YQjm4U5.png" group-title="Français - Divers",BIP TV (720p)
 https://hls-biptv.archistream.live/hls/master.m3u8
-#EXTINF:-1 tvg-id="Bouke.be@SD" tvg-logo="https://i.imgur.com/STLavel.png" group-title="Français - Divers",Bouke (504p)
-https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8
 #EXTINF:-1 tvg-id="Bruzz.be@SD" tvg-logo="https://i.imgur.com/OYlYidF.png" group-title="Français - Divers",Bruzz (720p)
 https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="BX1.be@SD" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="Français - Divers",BX1 (504p)
-https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
 #EXTINF:-1 tvg-id="Canal9.ch@SD" tvg-logo="https://i.imgur.com/TNciMh2.png" group-title="Français - Divers",Canal 9 (1080p)
 https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaJura.ch@SD" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg" group-title="Français - Divers",Canal Alpha Jura (1080p)
@@ -1445,6 +1445,8 @@ https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a2/Le_Manoir_du_Diab
 https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4d/Le_Monstre_%281903%29.webm/Le_Monstre_%281903%29.webm.480p.vp9.webm
 #EXTINF:-1 group-title="VOD - Classiques français",Le Phénix ou le Coffret de cristal (1905) excerpt (Georges Méliès)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bb/Le_Ph%C3%A9nix_ou_le_Coffret_de_cristal_%281905%29_excerpt.webm/Le_Ph%C3%A9nix_ou_le_Coffret_de_cristal_%281905%29_excerpt.webm.240p.vp9.webm
+#EXTINF:-1 group-title="VOD - Classiques français",Le Vitrail diabolique ( 1911) (Georges Méliès)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e6/Le_Vitrail_diabolique_%28_1911%29.webm/Le_Vitrail_diabolique_%28_1911%29.webm.480p.vp9.webm
 #EXTINF:-1 group-title="VOD - Classiques français",Le Voyage Dans La Lune (Georges Méliès)
 https://upload.wikimedia.org/wikipedia/commons/7/7f/Le_Voyage_Dans_La_Lune.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 #EXTINF:-1 group-title="VOD - Classiques français",Le Voyage dans la Lune (1902) (Georges Méliès)
@@ -1463,8 +1465,6 @@ https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/Les_Cartes_vivant
 https://upload.wikimedia.org/wikipedia/commons/transcoded/8/84/Les_M%C3%A9sadventures_d%27un_photographe_%281908%29.webm/Les_M%C3%A9sadventures_d%27un_photographe_%281908%29.webm.480p.vp9.webm
 #EXTINF:-1 group-title="VOD - Classiques français",Pauvre John ou les Aventures d'un buveur de whisky (1907) (Georges Méliès)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0a/Pauvre_John_ou_les_Aventures_d%27un_buveur_de_whisky_%281907%29.webm/Pauvre_John_ou_les_Aventures_d%27un_buveur_de_whisky_%281907%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Playing Cards (1896) (Georges Méliès)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/Playing_Cards_%281896%29.webm/Playing_Cards_%281896%29.webm.480p.vp9.webm
 #EXTINF:-1 group-title="VOD - Classiques français",Salon de coiffure (1908) (Georges Méliès)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fd/Salon_de_coiffure_%281908%29.webm/Salon_de_coiffure_%281908%29.webm.480p.vp9.webm
 #EXTINF:-1 group-title="VOD - Classiques français",Sorcellerie culinaire (1904) (Georges Méliès)
@@ -1491,6 +1491,8 @@ https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ea/C%27est_Papa_qui_
 https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5c/ERREUR_TRAGIQUE_%28Extrait%29.webm/ERREUR_TRAGIQUE_%28Extrait%29.webm.480p.vp9.webm
 #EXTINF:-1 group-title="VOD - Classiques français",Héliogabale (1911) (Louis Feuillade)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/H%C3%A9liogabale_%281911%29.webm/H%C3%A9liogabale_%281911%29.webm.240p.vp9.webm
+#EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 01 - L'Ombre mystérieuse (1916) (Louis Feuillade)
+https://upload.wikimedia.org/wikipedia/commons/5/5e/Judex_-_Episode_01_-_L%27Ombre_myst%C3%A9rieuse_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 #EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 02 - L'Expiation (1916) (Louis Feuillade)
 https://upload.wikimedia.org/wikipedia/commons/3/3d/Judex_-_Episode_02_-_L%27Expiation_%281916%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 #EXTINF:-1 group-title="VOD - Classiques français",Judex - Episode 03 - La Meute fantastique (1916) (Louis Feuillade)
@@ -1527,8 +1529,6 @@ https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/La_Tare_%281911%2
 https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9e/La_course_aux_potirons_%281908%29.webm/La_course_aux_potirons_%281908%29.webm.480p.vp9.webm
 #EXTINF:-1 group-title="VOD - Classiques français",La hantise (1912) (Louis Feuillade)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/La_hantise_%281912%29.webm/La_hantise_%281912%29.webm.480p.vp9.webm
-#EXTINF:-1 group-title="VOD - Classiques français",Le Nain Part 1 (1912) (Louis Feuillade)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Le_Nain_Part_1_%281912%29.webm/Le_Nain_Part_1_%281912%29.webm.480p.vp9.webm
 #EXTINF:-1 group-title="VOD - Classiques français",Le Printemps (1909) (Louis Feuillade)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e4/Le_Printemps_%281909%29.webm/Le_Printemps_%281909%29.webm.480p.vp9.webm
 #EXTINF:-1 group-title="VOD - Classiques français",Le Trust Fragment 1 (1911) (Louis Feuillade)
